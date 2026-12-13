@@ -83,7 +83,7 @@ The application includes an interactive test suite verifying all required edge c
 
 ### Step 1: Clone & Navigate to Repository
 ```powershell
-cd c:\ANTIGRAVITY\NTCC\T20
+cd c:\NTCC\T20
 ```
 
 ### Step 2: Install Dependencies
